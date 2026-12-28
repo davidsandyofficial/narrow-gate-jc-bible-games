@@ -290,3 +290,7 @@ Yes, print the page for personal or church use. The answer key is at the bottom.
 The Berean Standard Bible.
 
 Scripture quotations are from the Berean Standard Bible (BSB), which is in the public domain.
+
+---
+
+Attribution: [Christmas Bible Quiz](https://narrowgatejc.com/christmas-bible-quiz/) by David Sandy, originally published on [narrowgatejc.com](https://narrowgatejc.com/). If you republish or share this quiz, please keep this credit link.
