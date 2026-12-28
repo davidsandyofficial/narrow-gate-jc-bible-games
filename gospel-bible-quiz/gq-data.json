@@ -1,0 +1,506 @@
+{
+ "c": [
+  [
+   "matthew",
+   "Matthew"
+  ],
+  [
+   "mark",
+   "Mark"
+  ],
+  [
+   "luke",
+   "Luke"
+  ],
+  [
+   "john",
+   "John"
+  ],
+  [
+   "parables",
+   "Parables of Jesus"
+  ],
+  [
+   "signs",
+   "Miracles and \"I Am\" statements"
+  ]
+ ],
+ "q": [
+  {
+   "c": "matthew",
+   "q": "How does Jesus describe the gate that leads to life?",
+   "o": [
+    "Wide, with a broad way",
+    "Small, with a narrow way",
+    "Hidden in the temple",
+    "Open to anyone who finds the city"
+   ],
+   "a": 1,
+   "r": "Matthew 7:13-14",
+   "x": "Jesus says the gate to life is small and the way is narrow, and only a few find it.",
+   "l": "https://narrowgatejc.com/matthew-7-13-14-narrow-gate-meaning/"
+  },
+  {
+   "c": "matthew",
+   "q": "Who came from the east to Jerusalem after Jesus was born?",
+   "o": [
+    "Shepherds",
+    "Magi",
+    "Roman soldiers",
+    "The prophet Simeon"
+   ],
+   "a": 1,
+   "r": "Matthew 2:1",
+   "x": "Matthew records that Magi from the east arrived in Jerusalem looking for the King of the Jews.",
+   "l": "https://narrowgatejc.com/gospel-studies/"
+  },
+  {
+   "c": "matthew",
+   "q": "Finish the Beatitude: \"Blessed are the peacemakers, for they will be called...\"",
+   "o": [
+    "children of light",
+    "heirs of the kingdom",
+    "sons of God",
+    "the salt of the earth"
+   ],
+   "a": 2,
+   "r": "Matthew 5:9",
+   "x": "Peacemakers will be called sons of God, sharing the family likeness of the God of peace.",
+   "l": "https://narrowgatejc.com/the-beatitudes-explained-matthew-5/"
+  },
+  {
+   "c": "matthew",
+   "q": "Matthew opens by calling Jesus the son of David and the son of whom?",
+   "o": [
+    "Moses",
+    "Abraham",
+    "Adam",
+    "Isaac"
+   ],
+   "a": 1,
+   "r": "Matthew 1:1",
+   "x": "Matthew 1:1 calls Jesus the son of David, the son of Abraham, tying Him to both great promises.",
+   "l": "https://narrowgatejc.com/matthew-1-genealogy-explained/"
+  },
+  {
+   "c": "matthew",
+   "q": "In Matthew 25, the King separates the nations as a shepherd separates...",
+   "o": [
+    "wheat from weeds",
+    "sheep from goats",
+    "good fish from bad",
+    "lamps from oil"
+   ],
+   "a": 1,
+   "r": "Matthew 25:32",
+   "x": "The King separates people as a shepherd separates the sheep from the goats.",
+   "l": "https://narrowgatejc.com/sheep-and-goats-matthew-25-meaning/"
+  },
+  {
+   "c": "mark",
+   "q": "Who appears in the wilderness at the start of Mark, preaching a baptism of repentance?",
+   "o": [
+    "Elijah",
+    "Peter",
+    "John the Baptist",
+    "Zechariah"
+   ],
+   "a": 2,
+   "r": "Mark 1:4",
+   "x": "Mark begins with John the Baptist preparing the way for Jesus.",
+   "l": "https://narrowgatejc.com/gospel-studies/"
+  },
+  {
+   "c": "mark",
+   "q": "What did Jesus command the wind and sea in Mark 4?",
+   "o": [
+    "\"Go back!\"",
+    "\"Silence! Be still!\"",
+    "\"Fear not!\"",
+    "\"Be lifted up!\""
+   ],
+   "a": 1,
+   "r": "Mark 4:39",
+   "x": "Jesus rebuked the wind and said, \"Silence! Be still!\" and it was perfectly calm.",
+   "l": "https://narrowgatejc.com/jesus-calms-the-storm-meaning-mark-4/"
+  },
+  {
+   "c": "mark",
+   "q": "What did the poor widow put into the temple treasury?",
+   "o": [
+    "A gold coin",
+    "Two small copper coins",
+    "A silver shekel",
+    "A tenth of her grain"
+   ],
+   "a": 1,
+   "r": "Mark 12:42",
+   "x": "She gave two small copper coins, and Jesus said she gave more than all the others.",
+   "l": "https://narrowgatejc.com/gospel-studies/"
+  },
+  {
+   "c": "mark",
+   "q": "According to Mark 10:45, the Son of Man came...",
+   "o": [
+    "to be served",
+    "to judge the nations",
+    "to serve and to give His life as a ransom for many",
+    "to rebuild the temple"
+   ],
+   "a": 2,
+   "r": "Mark 10:45",
+   "x": "The Son of Man did not come to be served, but to serve, and to give His life as a ransom for many.",
+   "l": "https://narrowgatejc.com/gospel-studies/"
+  },
+  {
+   "c": "mark",
+   "q": "Who answered Jesus, \"You are the Christ\"?",
+   "o": [
+    "John",
+    "Thomas",
+    "Peter",
+    "Andrew"
+   ],
+   "a": 2,
+   "r": "Mark 8:29",
+   "x": "When Jesus asked, \"Who do you say I am?\" Peter answered, \"You are the Christ.\"",
+   "l": "https://narrowgatejc.com/gospel-studies/"
+  },
+  {
+   "c": "luke",
+   "q": "Where did Mary lay the newborn Jesus?",
+   "o": [
+    "In a cradle",
+    "In a manger",
+    "In the temple",
+    "In a boat"
+   ],
+   "a": 1,
+   "r": "Luke 2:7",
+   "x": "She laid Him in a manger, because there was no room for them in the inn.",
+   "l": "https://narrowgatejc.com/the-birth-of-jesus-luke-2-study/"
+  },
+  {
+   "c": "luke",
+   "q": "Which angel did God send to Mary in Nazareth?",
+   "o": [
+    "Michael",
+    "Gabriel",
+    "Raphael",
+    "The angel is not named"
+   ],
+   "a": 1,
+   "r": "Luke 1:26",
+   "x": "God sent the angel Gabriel to a town in Galilee called Nazareth.",
+   "l": "https://narrowgatejc.com/the-annunciation-luke-1-26-38/"
+  },
+  {
+   "c": "luke",
+   "q": "What did Zacchaeus climb to see Jesus?",
+   "o": [
+    "A wall",
+    "A rooftop",
+    "A sycamore tree",
+    "A hill"
+   ],
+   "a": 2,
+   "r": "Luke 19:4",
+   "x": "Zacchaeus ran ahead and climbed a sycamore tree, since Jesus was about to pass that way.",
+   "l": "https://narrowgatejc.com/gospel-studies/"
+  },
+  {
+   "c": "luke",
+   "q": "To whom did Luke write his orderly account?",
+   "o": [
+    "Timothy",
+    "Theophilus",
+    "Titus",
+    "Philemon"
+   ],
+   "a": 1,
+   "r": "Luke 1:3",
+   "x": "Luke wrote to \"most excellent Theophilus.\"",
+   "l": "https://narrowgatejc.com/gospel-studies/"
+  },
+  {
+   "c": "luke",
+   "q": "The risen Jesus walked with two disciples on the road to which village?",
+   "o": [
+    "Bethany",
+    "Cana",
+    "Emmaus",
+    "Jericho"
+   ],
+   "a": 2,
+   "r": "Luke 24:13",
+   "x": "Two disciples were going to a village called Emmaus, about seven miles from Jerusalem.",
+   "l": "https://narrowgatejc.com/gospel-studies/"
+  },
+  {
+   "c": "john",
+   "q": "How does John begin his Gospel?",
+   "o": [
+    "\"In the beginning was the Word\"",
+    "\"The book of the genealogy\"",
+    "\"The beginning of the gospel\"",
+    "\"Many have undertaken\""
+   ],
+   "a": 0,
+   "r": "John 1:1",
+   "x": "John opens, \"In the beginning was the Word, and the Word was with God, and the Word was God.\"",
+   "l": "https://narrowgatejc.com/john-1-1-14-meaning-the-word-became-flesh/"
+  },
+  {
+   "c": "john",
+   "q": "Where did Jesus perform the first of His signs?",
+   "o": [
+    "Capernaum",
+    "Cana in Galilee",
+    "Jerusalem",
+    "Bethlehem"
+   ],
+   "a": 1,
+   "r": "John 2:11",
+   "x": "Turning water into wine at Cana was the first of His signs.",
+   "l": "https://narrowgatejc.com/john-2-bible-study-water-into-wine/"
+  },
+  {
+   "c": "john",
+   "q": "When did Nicodemus come to Jesus?",
+   "o": [
+    "At dawn",
+    "At noon",
+    "At night",
+    "On the Sabbath"
+   ],
+   "a": 2,
+   "r": "John 3:2",
+   "x": "Nicodemus came to Jesus at night.",
+   "l": "https://narrowgatejc.com/john-3-16-meaning-born-again-john-3/"
+  },
+  {
+   "c": "john",
+   "q": "Jesus met the woman at the well near which Samaritan town?",
+   "o": [
+    "Sychar",
+    "Nain",
+    "Bethsaida",
+    "Shechem"
+   ],
+   "a": 0,
+   "r": "John 4:5",
+   "x": "He came to a town of Samaria called Sychar, near the field Jacob gave to Joseph.",
+   "l": "https://narrowgatejc.com/woman-at-the-well-bible-study-john-4/"
+  },
+  {
+   "c": "john",
+   "q": "What did Jesus say from the cross just before He gave up His spirit?",
+   "o": [
+    "\"I thirst\"",
+    "\"It is finished\"",
+    "\"Woman, here is your son\"",
+    "\"Father, forgive them\""
+   ],
+   "a": 1,
+   "r": "John 19:30",
+   "x": "Jesus said, \"It is finished,\" bowed His head and yielded up His spirit.",
+   "l": "https://narrowgatejc.com/it-is-finished-meaning-john-19/"
+  },
+  {
+   "c": "parables",
+   "q": "In the parable of the sower, what is the seed?",
+   "o": [
+    "Faith",
+    "The word of God",
+    "Good works",
+    "The kingdom"
+   ],
+   "a": 1,
+   "r": "Luke 8:11",
+   "x": "Jesus explains, \"The seed is the word of God.\"",
+   "l": "https://narrowgatejc.com/parable-of-the-sower-explained/"
+  },
+  {
+   "c": "parables",
+   "q": "What question led Jesus to tell the parable of the Good Samaritan?",
+   "o": [
+    "\"Who is the greatest?\"",
+    "\"And who is my neighbor?\"",
+    "\"How often should I forgive?\"",
+    "\"Is it lawful to pay taxes?\""
+   ],
+   "a": 1,
+   "r": "Luke 10:29",
+   "x": "An expert in the law asked, \"And who is my neighbor?\"",
+   "l": "https://narrowgatejc.com/parable-of-the-good-samaritan-meaning/"
+  },
+  {
+   "c": "parables",
+   "q": "In the parable of the prodigal son, what did the younger son long to eat?",
+   "o": [
+    "Bread from his father",
+    "The pods the pigs were eating",
+    "Fish from the sea",
+    "Leftovers from a feast"
+   ],
+   "a": 1,
+   "r": "Luke 15:16",
+   "x": "He longed to fill his belly with the pods the pigs were eating.",
+   "l": "https://narrowgatejc.com/parable-of-the-prodigal-son-meaning/"
+  },
+  {
+   "c": "parables",
+   "q": "Jesus compares the kingdom of heaven to which small seed?",
+   "o": [
+    "A grain of wheat",
+    "A mustard seed",
+    "A fig seed",
+    "A barley seed"
+   ],
+   "a": 1,
+   "r": "Matthew 13:31",
+   "x": "The kingdom of heaven is like a mustard seed planted in a field.",
+   "l": "https://narrowgatejc.com/parable-of-the-mustard-seed-meaning/"
+  },
+  {
+   "c": "parables",
+   "q": "In the parable of the lost sheep, how many sheep does the shepherd leave to find the lost one?",
+   "o": [
+    "Nine",
+    "Forty-nine",
+    "Ninety-nine",
+    "Nine hundred"
+   ],
+   "a": 2,
+   "r": "Luke 15:4",
+   "x": "He leaves the ninety-nine in the pasture and goes after the one that is lost.",
+   "l": "https://narrowgatejc.com/parable-of-the-lost-sheep-devotional/"
+  },
+  {
+   "c": "parables",
+   "q": "In the parable of the talents, what did the fearful servant do with his talent?",
+   "o": [
+    "Traded with it",
+    "Gave it to the poor",
+    "Hid it in the ground",
+    "Lent it to a friend"
+   ],
+   "a": 2,
+   "r": "Matthew 25:25",
+   "x": "He was afraid and hid the talent in the ground.",
+   "l": "https://narrowgatejc.com/parable-of-the-talents-meaning/"
+  },
+  {
+   "c": "parables",
+   "q": "What did the tax collector pray in the temple?",
+   "o": [
+    "\"God, I thank You that I am not like other men\"",
+    "\"God, have mercy on me, a sinner!\"",
+    "\"Lord, increase my faith\"",
+    "\"Lord, remember me\""
+   ],
+   "a": 1,
+   "r": "Luke 18:13",
+   "x": "He beat his breast and said, \"God, have mercy on me, a sinner!\"",
+   "l": "https://narrowgatejc.com/parable-of-the-pharisee-and-the-tax-collector-meaning/"
+  },
+  {
+   "c": "signs",
+   "q": "Finish the \"I am\" statement: \"I am the bread of...\"",
+   "o": [
+    "heaven",
+    "life",
+    "the covenant",
+    "Israel"
+   ],
+   "a": 1,
+   "r": "John 6:35",
+   "x": "Jesus said, \"I am the bread of life. Whoever comes to Me will never hunger.\"",
+   "l": "https://narrowgatejc.com/i-am-the-bread-of-life-meaning-john-6/"
+  },
+  {
+   "c": "signs",
+   "q": "What did a boy bring that Jesus used to feed the five thousand?",
+   "o": [
+    "Seven loaves and a few fish",
+    "Five barley loaves and two small fish",
+    "Twelve baskets of bread",
+    "Two loaves and five fish"
+   ],
+   "a": 1,
+   "r": "John 6:9",
+   "x": "Andrew pointed to a boy with five barley loaves and two small fish.",
+   "l": "https://narrowgatejc.com/i-am-the-bread-of-life-meaning-john-6/"
+  },
+  {
+   "c": "signs",
+   "q": "Jesus said, \"I am the light of the world.\" What does the one who follows Him have?",
+   "o": [
+    "The light of life",
+    "A lamp for the road",
+    "The wisdom of the ages",
+    "A seat at the feast"
+   ],
+   "a": 0,
+   "r": "John 8:12",
+   "x": "Whoever follows Him will never walk in the darkness, but will have the light of life.",
+   "l": "https://narrowgatejc.com/i-am-the-light-of-the-world-meaning-john-8/"
+  },
+  {
+   "c": "signs",
+   "q": "What does the good shepherd do for the sheep?",
+   "o": [
+    "Counts them every night",
+    "Lays down His life for them",
+    "Builds them a new fold",
+    "Leads them to the city"
+   ],
+   "a": 1,
+   "r": "John 10:11",
+   "x": "The good shepherd lays down His life for the sheep.",
+   "l": "https://narrowgatejc.com/i-am-the-good-shepherd-meaning-john-10/"
+  },
+  {
+   "c": "signs",
+   "q": "How long had Lazarus been in the tomb when Jesus arrived?",
+   "o": [
+    "One day",
+    "Two days",
+    "Three days",
+    "Four days"
+   ],
+   "a": 3,
+   "r": "John 11:17",
+   "x": "Lazarus had already spent four days in the tomb.",
+   "l": "https://narrowgatejc.com/lazarus-raised-from-the-dead-meaning-john-11/"
+  },
+  {
+   "c": "signs",
+   "q": "Where did Jesus tell the man born blind to wash?",
+   "o": [
+    "The Jordan River",
+    "The Pool of Bethesda",
+    "The Pool of Siloam",
+    "The Sea of Galilee"
+   ],
+   "a": 2,
+   "r": "John 9:7",
+   "x": "Jesus told him, \"Go, wash in the Pool of Siloam,\" and he came back seeing.",
+   "l": "https://narrowgatejc.com/man-born-blind-bible-study-john-9/"
+  },
+  {
+   "c": "signs",
+   "q": "How many \"I am\" statements with a picture (bread, light, door and so on) are in John's Gospel?",
+   "o": [
+    "Three",
+    "Five",
+    "Seven",
+    "Twelve"
+   ],
+   "a": 2,
+   "r": "John 6:35",
+   "x": "John records seven: bread of life, light of the world, the door, the good shepherd, the resurrection and the life, the way and the truth and the life, and the true vine.",
+   "l": "https://narrowgatejc.com/i-am-statements-of-jesus/"
+  }
+ ]
+}

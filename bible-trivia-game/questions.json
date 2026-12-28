@@ -1,0 +1,2454 @@
+{
+ "version": "1.0.0",
+ "translation": "Berean Standard Bible (BSB)",
+ "questions": [
+  {
+   "id": "who-001",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "easy",
+   "ref": "Genesis 1:3",
+   "quote": "Let there be light",
+   "question": "Who said it?",
+   "choices": [
+    "God",
+    "Adam",
+    "Moses",
+    "Noah"
+   ],
+   "answer": "God",
+   "explain": "In the opening chapter of Genesis, God speaks light into being on the first day of creation."
+  },
+  {
+   "id": "who-002",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "easy",
+   "ref": "Genesis 4:9",
+   "quote": "Am I my brother’s keeper?",
+   "question": "Who said it?",
+   "choices": [
+    "Cain",
+    "Abel",
+    "Adam",
+    "Esau"
+   ],
+   "answer": "Cain",
+   "explain": "Cain said this to the LORD after he killed his brother Abel."
+  },
+  {
+   "id": "who-003",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "easy",
+   "ref": "Genesis 45:4",
+   "quote": "I am Joseph, your brother",
+   "question": "Who said it?",
+   "choices": [
+    "Joseph",
+    "Benjamin",
+    "Judah",
+    "Reuben"
+   ],
+   "answer": "Joseph",
+   "explain": "Joseph revealed himself to his brothers in Egypt after they came to buy grain."
+  },
+  {
+   "id": "who-004",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "easy",
+   "ref": "Exodus 3:14",
+   "quote": "I AM WHO I AM",
+   "question": "Who said it?",
+   "choices": [
+    "God",
+    "Moses",
+    "Aaron",
+    "Pharaoh"
+   ],
+   "answer": "God",
+   "explain": "God told Moses His name from the burning bush, and Moses was to tell Israel that I AM had sent him."
+  },
+  {
+   "id": "who-005",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "easy",
+   "ref": "Joshua 24:15",
+   "quote": "As for me and my house, we will serve the LORD!",
+   "question": "Who said it?",
+   "choices": [
+    "Joshua",
+    "Moses",
+    "Caleb",
+    "Samuel"
+   ],
+   "answer": "Joshua",
+   "explain": "Joshua challenged Israel at Shechem to choose whom they would serve."
+  },
+  {
+   "id": "who-006",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "easy",
+   "ref": "Ruth 1:16",
+   "quote": "your people will be my people, and your God will be my God.",
+   "question": "Who said it?",
+   "choices": [
+    "Ruth",
+    "Naomi",
+    "Orpah",
+    "Hannah"
+   ],
+   "answer": "Ruth",
+   "explain": "Ruth said this to her mother-in-law Naomi on the road back to Bethlehem."
+  },
+  {
+   "id": "who-007",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "easy",
+   "ref": "1 Samuel 17:45",
+   "quote": "I come against you in the name of the LORD of Hosts",
+   "question": "Who said it?",
+   "choices": [
+    "David",
+    "Saul",
+    "Jonathan",
+    "Samuel"
+   ],
+   "answer": "David",
+   "explain": "David said this to Goliath the Philistine before the battle."
+  },
+  {
+   "id": "who-008",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "easy",
+   "ref": "Matthew 16:16",
+   "quote": "You are the Christ, the Son of the living God.",
+   "question": "Who said it?",
+   "choices": [
+    "Peter",
+    "Andrew",
+    "John",
+    "Thomas"
+   ],
+   "answer": "Peter",
+   "explain": "Simon Peter answered Jesus this way near Caesarea Philippi."
+  },
+  {
+   "id": "who-009",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "easy",
+   "ref": "Luke 1:38",
+   "quote": "I am the Lord’s servant",
+   "question": "Who said it?",
+   "choices": [
+    "Mary",
+    "Elizabeth",
+    "Martha",
+    "Anna"
+   ],
+   "answer": "Mary",
+   "explain": "Mary answered the angel Gabriel this way after hearing she would bear the Son of God."
+  },
+  {
+   "id": "who-010",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "easy",
+   "ref": "John 20:28",
+   "quote": "My Lord and my God!",
+   "question": "Who said it?",
+   "choices": [
+    "Thomas",
+    "Peter",
+    "Philip",
+    "Nathanael"
+   ],
+   "answer": "Thomas",
+   "explain": "Thomas said this when he saw the risen Jesus, a week after doubting the other disciples."
+  },
+  {
+   "id": "who-011",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "easy",
+   "ref": "John 14:6",
+   "quote": "I am the way and the truth and the life.",
+   "question": "Who said it?",
+   "choices": [
+    "Jesus",
+    "John the Baptist",
+    "Peter",
+    "Paul"
+   ],
+   "answer": "Jesus",
+   "explain": "Jesus said this to His disciples, adding that no one comes to the Father except through Him."
+  },
+  {
+   "id": "who-012",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "easy",
+   "ref": "John 11:25",
+   "quote": "I am the resurrection and the life.",
+   "question": "Who said it?",
+   "choices": [
+    "Jesus",
+    "Martha",
+    "Lazarus",
+    "Mary of Bethany"
+   ],
+   "answer": "Jesus",
+   "explain": "Jesus said this to Martha before He raised her brother Lazarus."
+  },
+  {
+   "id": "who-013",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "easy",
+   "ref": "Matthew 4:19",
+   "quote": "Come, follow Me",
+   "question": "Who said it?",
+   "choices": [
+    "Jesus",
+    "John the Baptist",
+    "Andrew",
+    "Moses"
+   ],
+   "answer": "Jesus",
+   "explain": "Jesus called Peter and Andrew, who were casting a net into the sea, and said He would make them fishers of men."
+  },
+  {
+   "id": "who-014",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "easy",
+   "ref": "Acts 16:30",
+   "quote": "Sirs, what must I do to be saved?",
+   "question": "Who said it?",
+   "choices": [
+    "The Philippian jailer",
+    "Cornelius",
+    "The Ethiopian eunuch",
+    "Zacchaeus"
+   ],
+   "answer": "The Philippian jailer",
+   "explain": "The jailer in Philippi asked Paul and Silas this after an earthquake opened the prison doors."
+  },
+  {
+   "id": "who-015",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "medium",
+   "ref": "Genesis 3:13",
+   "quote": "The serpent deceived me",
+   "question": "Who said it?",
+   "choices": [
+    "Eve",
+    "Sarah",
+    "Rebekah",
+    "Rachel"
+   ],
+   "answer": "Eve",
+   "explain": "The woman answered the LORD God this way after she ate the forbidden fruit."
+  },
+  {
+   "id": "who-016",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "medium",
+   "ref": "Genesis 27:19",
+   "quote": "I am Esau, your firstborn.",
+   "question": "Who said it?",
+   "choices": [
+    "Jacob",
+    "Isaac",
+    "Laban",
+    "Joseph"
+   ],
+   "answer": "Jacob",
+   "explain": "Jacob said this to his father Isaac while deceiving him to receive Esau's blessing."
+  },
+  {
+   "id": "who-017",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "medium",
+   "ref": "Exodus 3:11",
+   "quote": "Who am I, that I should go to Pharaoh and bring the Israelites out of Egypt?",
+   "question": "Who said it?",
+   "choices": [
+    "Moses",
+    "Aaron",
+    "Joshua",
+    "Gideon"
+   ],
+   "answer": "Moses",
+   "explain": "Moses asked God this at the burning bush when God called him to lead Israel out of Egypt."
+  },
+  {
+   "id": "who-018",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "medium",
+   "ref": "Exodus 5:2",
+   "quote": "Who is the LORD that I should obey His voice and let Israel go?",
+   "question": "Who said it?",
+   "choices": [
+    "Pharaoh",
+    "Balaam",
+    "Nebuchadnezzar",
+    "Herod"
+   ],
+   "answer": "Pharaoh",
+   "explain": "Pharaoh refused Moses and Aaron when they asked him to let Israel go."
+  },
+  {
+   "id": "who-019",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "medium",
+   "ref": "1 Samuel 3:10",
+   "quote": "Speak, for Your servant is listening.",
+   "question": "Who said it?",
+   "choices": [
+    "Samuel",
+    "Eli",
+    "David",
+    "Saul"
+   ],
+   "answer": "Samuel",
+   "explain": "Samuel answered this way when the LORD called him by name at night."
+  },
+  {
+   "id": "who-020",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "medium",
+   "ref": "2 Samuel 12:7",
+   "quote": "You are that man!",
+   "question": "Who said it?",
+   "choices": [
+    "Nathan",
+    "Samuel",
+    "Gad",
+    "Ahijah"
+   ],
+   "answer": "Nathan",
+   "explain": "The prophet Nathan said this to King David after telling the parable of the poor man's lamb."
+  },
+  {
+   "id": "who-021",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "medium",
+   "ref": "1 Kings 18:21",
+   "quote": "How long will you waver between two opinions?",
+   "question": "Who said it?",
+   "choices": [
+    "Elijah",
+    "Elisha",
+    "Isaiah",
+    "Samuel"
+   ],
+   "answer": "Elijah",
+   "explain": "Elijah asked this of the people on Mount Carmel before the contest with the prophets of Baal."
+  },
+  {
+   "id": "who-022",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "medium",
+   "ref": "Job 1:21",
+   "quote": "The LORD gave, and the LORD has taken away. Blessed be the name of the LORD.",
+   "question": "Who said it?",
+   "choices": [
+    "Job",
+    "Eliphaz",
+    "Bildad",
+    "Elihu"
+   ],
+   "answer": "Job",
+   "explain": "Job said this after losing his children and possessions, and he did not sin in what he said."
+  },
+  {
+   "id": "who-023",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "medium",
+   "ref": "Isaiah 6:8",
+   "quote": "Here am I. Send me!",
+   "question": "Who said it?",
+   "choices": [
+    "Isaiah",
+    "Jeremiah",
+    "Ezekiel",
+    "Samuel"
+   ],
+   "answer": "Isaiah",
+   "explain": "Isaiah answered the Lord this way in his vision of the Lord on His throne."
+  },
+  {
+   "id": "who-024",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "medium",
+   "ref": "Jonah 1:9",
+   "quote": "I am a Hebrew",
+   "question": "Who said it?",
+   "choices": [
+    "Jonah",
+    "Amos",
+    "Nahum",
+    "Obadiah"
+   ],
+   "answer": "Jonah",
+   "explain": "Jonah told the sailors this during the storm, saying he worshiped the LORD who made the sea and the dry land."
+  },
+  {
+   "id": "who-025",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "medium",
+   "ref": "Matthew 8:8",
+   "quote": "Lord, I am not worthy to have You come under my roof.",
+   "question": "Who said it?",
+   "choices": [
+    "A Roman centurion",
+    "Jairus",
+    "Nicodemus",
+    "Zacchaeus"
+   ],
+   "answer": "A Roman centurion",
+   "explain": "The centurion said this when he asked Jesus to heal his servant with just a word."
+  },
+  {
+   "id": "who-026",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "medium",
+   "ref": "Matthew 14:28",
+   "quote": "command me to come to You on the water.",
+   "question": "Who said it?",
+   "choices": [
+    "Peter",
+    "John",
+    "Andrew",
+    "James"
+   ],
+   "answer": "Peter",
+   "explain": "Peter said this to Jesus when the disciples saw Him walking on the sea."
+  },
+  {
+   "id": "who-027",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "medium",
+   "ref": "Luke 1:46",
+   "quote": "My soul magnifies the Lord,",
+   "question": "Who said it?",
+   "choices": [
+    "Mary",
+    "Elizabeth",
+    "Hannah",
+    "Anna"
+   ],
+   "answer": "Mary",
+   "explain": "Mary sang this after visiting Elizabeth, in the song often called the Magnificat."
+  },
+  {
+   "id": "who-028",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "medium",
+   "ref": "Luke 19:8",
+   "quote": "half of my possessions I give to the poor",
+   "question": "Who said it?",
+   "choices": [
+    "Zacchaeus",
+    "Matthew",
+    "The rich young ruler",
+    "Bartimaeus"
+   ],
+   "answer": "Zacchaeus",
+   "explain": "Zacchaeus said this to the Lord after Jesus came to his house in Jericho."
+  },
+  {
+   "id": "who-029",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "medium",
+   "ref": "John 1:29",
+   "quote": "Look, the Lamb of God, who takes away the sin of the world!",
+   "question": "Who said it?",
+   "choices": [
+    "John the Baptist",
+    "Andrew",
+    "Peter",
+    "Nathanael"
+   ],
+   "answer": "John the Baptist",
+   "explain": "John the Baptist said this when he saw Jesus coming toward him."
+  },
+  {
+   "id": "who-030",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "medium",
+   "ref": "John 6:68",
+   "quote": "Lord, to whom would we go? You have the words of eternal life.",
+   "question": "Who said it?",
+   "choices": [
+    "Peter",
+    "Thomas",
+    "Andrew",
+    "Philip"
+   ],
+   "answer": "Peter",
+   "explain": "Simon Peter said this after many disciples turned back and Jesus asked the Twelve if they wanted to leave too."
+  },
+  {
+   "id": "who-031",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "medium",
+   "ref": "John 11:27",
+   "quote": "I believe that You are the Christ, the Son of God",
+   "question": "Who said it?",
+   "choices": [
+    "Martha",
+    "Mary of Bethany",
+    "Mary Magdalene",
+    "Salome"
+   ],
+   "answer": "Martha",
+   "explain": "Martha said this to Jesus before her brother Lazarus was raised."
+  },
+  {
+   "id": "who-032",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "medium",
+   "ref": "Acts 9:5",
+   "quote": "Who are You, Lord?",
+   "question": "Who said it?",
+   "choices": [
+    "Saul",
+    "Ananias",
+    "Barnabas",
+    "Stephen"
+   ],
+   "answer": "Saul",
+   "explain": "Saul asked this on the road to Damascus, and the voice answered, \"I am Jesus, whom you are persecuting.\""
+  },
+  {
+   "id": "who-033",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "challenge",
+   "ref": "Genesis 18:14",
+   "quote": "Is anything too difficult for the LORD?",
+   "question": "Who said it?",
+   "choices": [
+    "The LORD",
+    "Abraham",
+    "Sarah",
+    "An angel"
+   ],
+   "answer": "The LORD",
+   "explain": "The LORD asked this after Sarah laughed at the promise that she would have a son."
+  },
+  {
+   "id": "who-034",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "challenge",
+   "ref": "Numbers 22:28",
+   "quote": "What have I done to you that you have beaten me these three times?",
+   "question": "Who said it?",
+   "choices": [
+    "Balaam’s donkey",
+    "Balaam",
+    "Balak",
+    "The angel of the LORD"
+   ],
+   "answer": "Balaam’s donkey",
+   "explain": "The LORD opened the donkey's mouth, and she spoke to Balaam on the road."
+  },
+  {
+   "id": "who-035",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "challenge",
+   "ref": "Judges 6:15",
+   "quote": "my clan is the weakest in Manasseh",
+   "question": "Who said it?",
+   "choices": [
+    "Gideon",
+    "Samson",
+    "Jephthah",
+    "Barak"
+   ],
+   "answer": "Gideon",
+   "explain": "Gideon said this to the angel of the LORD when he was called to save Israel from Midian."
+  },
+  {
+   "id": "who-036",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "challenge",
+   "ref": "1 Samuel 17:33",
+   "quote": "You are just a boy, and he has been a warrior from his youth.",
+   "question": "Who said it?",
+   "choices": [
+    "Saul",
+    "Jesse",
+    "Jonathan",
+    "Abner"
+   ],
+   "answer": "Saul",
+   "explain": "Saul said this to David when David offered to fight Goliath."
+  },
+  {
+   "id": "who-037",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "challenge",
+   "ref": "1 Kings 3:9",
+   "quote": "give Your servant an understanding heart to judge Your people",
+   "question": "Who said it?",
+   "choices": [
+    "Solomon",
+    "David",
+    "Rehoboam",
+    "Hezekiah"
+   ],
+   "answer": "Solomon",
+   "explain": "Solomon asked God for this in a dream at Gibeon, and the request pleased the Lord."
+  },
+  {
+   "id": "who-038",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "challenge",
+   "ref": "1 Kings 19:4",
+   "quote": "I have had enough, LORD",
+   "question": "Who said it?",
+   "choices": [
+    "Elijah",
+    "Jonah",
+    "Jeremiah",
+    "Moses"
+   ],
+   "answer": "Elijah",
+   "explain": "Elijah prayed this under a broom tree in the wilderness while fleeing from Jezebel."
+  },
+  {
+   "id": "who-039",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "challenge",
+   "ref": "2 Kings 6:16",
+   "quote": "those who are with us are more than those who are with them.",
+   "question": "Who said it?",
+   "choices": [
+    "Elisha",
+    "Elijah",
+    "Gehazi",
+    "Isaiah"
+   ],
+   "answer": "Elisha",
+   "explain": "Elisha told his servant this when an army surrounded the city, and the LORD opened the servant's eyes to see horses and chariots of fire."
+  },
+  {
+   "id": "who-040",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "challenge",
+   "ref": "Nehemiah 6:3",
+   "quote": "I am doing a great work and cannot come down.",
+   "question": "Who said it?",
+   "choices": [
+    "Nehemiah",
+    "Ezra",
+    "Zerubbabel",
+    "Sanballat"
+   ],
+   "answer": "Nehemiah",
+   "explain": "Nehemiah sent this answer to Sanballat and Geshem when they tried to lure him away from rebuilding the wall."
+  },
+  {
+   "id": "who-041",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "challenge",
+   "ref": "Esther 4:16",
+   "quote": "And if I perish, I perish!",
+   "question": "Who said it?",
+   "choices": [
+    "Esther",
+    "Ruth",
+    "Deborah",
+    "Vashti"
+   ],
+   "answer": "Esther",
+   "explain": "Esther said this when she agreed to go to the king uninvited after three days of fasting."
+  },
+  {
+   "id": "who-042",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "challenge",
+   "ref": "Jeremiah 1:6",
+   "quote": "I surely do not know how to speak, for I am only a child!",
+   "question": "Who said it?",
+   "choices": [
+    "Jeremiah",
+    "Isaiah",
+    "Ezekiel",
+    "Samuel"
+   ],
+   "answer": "Jeremiah",
+   "explain": "Jeremiah said this when the LORD called him and appointed him as a prophet to the nations."
+  },
+  {
+   "id": "who-043",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "challenge",
+   "ref": "Mark 9:24",
+   "quote": "I do believe; help my unbelief!",
+   "question": "Who said it?",
+   "choices": [
+    "The boy’s father",
+    "Jairus",
+    "Bartimaeus",
+    "Nicodemus"
+   ],
+   "answer": "The boy’s father",
+   "explain": "The father of a boy with an unclean spirit cried this out to Jesus."
+  },
+  {
+   "id": "who-044",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "challenge",
+   "ref": "John 9:25",
+   "quote": "I was blind, but now I see!",
+   "question": "Who said it?",
+   "choices": [
+    "The man born blind",
+    "Bartimaeus",
+    "Lazarus",
+    "The lame man at Bethesda"
+   ],
+   "answer": "The man born blind",
+   "explain": "The man Jesus healed answered the Pharisees this way when they questioned him."
+  },
+  {
+   "id": "who-045",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "challenge",
+   "ref": "John 20:25",
+   "quote": "Unless I see the nail marks in His hands",
+   "question": "Who said it?",
+   "choices": [
+    "Thomas",
+    "Peter",
+    "Philip",
+    "Nathanael"
+   ],
+   "answer": "Thomas",
+   "explain": "Thomas said this to the other disciples after they told him they had seen the risen Lord."
+  },
+  {
+   "id": "who-046",
+   "type": "who",
+   "topic": "who",
+   "difficulty": "challenge",
+   "ref": "Acts 26:28",
+   "quote": "Can you persuade me in such a short time to become a Christian?",
+   "question": "Who said it?",
+   "choices": [
+    "King Agrippa",
+    "Festus",
+    "Felix",
+    "Herod Antipas"
+   ],
+   "answer": "King Agrippa",
+   "explain": "King Agrippa said this to Paul after hearing his defense."
+  },
+  {
+   "id": "book-001",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "easy",
+   "ref": "Genesis 1:1",
+   "quote": "“In the beginning God created the heavens and the earth.”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Genesis",
+    "Exodus",
+    "John",
+    "Psalms"
+   ],
+   "answer": "Genesis",
+   "explain": "The Bible opens with the creation account in Genesis."
+  },
+  {
+   "id": "book-002",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "easy",
+   "ref": "Genesis 6:14",
+   "question": "God tells a righteous man to build an ark of gopher wood and coat it with pitch.",
+   "choices": [
+    "Genesis",
+    "Exodus",
+    "Jonah",
+    "Hebrews"
+   ],
+   "answer": "Genesis",
+   "explain": "God gave Noah these instructions before the flood in Genesis 6."
+  },
+  {
+   "id": "book-003",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "easy",
+   "ref": "Exodus 14:21",
+   "question": "Moses stretches out his hand over the sea, and the LORD drives it back with a strong east wind.",
+   "choices": [
+    "Exodus",
+    "Joshua",
+    "Numbers",
+    "Jonah"
+   ],
+   "answer": "Exodus",
+   "explain": "Israel crossed the sea on dry ground in Exodus 14."
+  },
+  {
+   "id": "book-004",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "easy",
+   "ref": "Joshua 6:20",
+   "question": "The people shout, and the wall of a city collapses.",
+   "choices": [
+    "Joshua",
+    "Judges",
+    "Numbers",
+    "2 Kings"
+   ],
+   "answer": "Joshua",
+   "explain": "The walls of Jericho fell in Joshua 6."
+  },
+  {
+   "id": "book-005",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "easy",
+   "ref": "Judges 16:17",
+   "question": "A strong man tells Delilah that his strength will leave him if his hair is shaved.",
+   "choices": [
+    "Judges",
+    "1 Samuel",
+    "Ruth",
+    "2 Samuel"
+   ],
+   "answer": "Judges",
+   "explain": "Samson told Delilah the secret of his strength in Judges 16."
+  },
+  {
+   "id": "book-006",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "easy",
+   "ref": "1 Samuel 17:49",
+   "question": "David slings a stone that strikes the Philistine on the forehead.",
+   "choices": [
+    "1 Samuel",
+    "2 Samuel",
+    "Judges",
+    "1 Kings"
+   ],
+   "answer": "1 Samuel",
+   "explain": "David defeated Goliath in 1 Samuel 17."
+  },
+  {
+   "id": "book-007",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "easy",
+   "ref": "Psalm 23:1",
+   "quote": "“The LORD is my shepherd; I shall not want.”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Psalms",
+    "Proverbs",
+    "Isaiah",
+    "Job"
+   ],
+   "answer": "Psalms",
+   "explain": "Psalm 23 is a Psalm of David about the LORD as shepherd."
+  },
+  {
+   "id": "book-008",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "easy",
+   "ref": "Daniel 6:22",
+   "quote": "“My God sent His angel and shut the mouths of the lions.”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Daniel",
+    "Esther",
+    "Jonah",
+    "Ezekiel"
+   ],
+   "answer": "Daniel",
+   "explain": "Daniel said this to King Darius after a night in the lions' den."
+  },
+  {
+   "id": "book-009",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "easy",
+   "ref": "Jonah 1:17",
+   "question": "The LORD appoints a great fish to swallow a prophet, who spends three days and three nights inside it.",
+   "choices": [
+    "Jonah",
+    "Nahum",
+    "Joel",
+    "Amos"
+   ],
+   "answer": "Jonah",
+   "explain": "Jonah was swallowed by the great fish in Jonah 1."
+  },
+  {
+   "id": "book-010",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "easy",
+   "ref": "Matthew 5:3",
+   "quote": "“Blessed are the poor in spirit, for theirs is the kingdom of heaven.”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Matthew",
+    "Luke",
+    "Mark",
+    "John"
+   ],
+   "answer": "Matthew",
+   "explain": "This is the first Beatitude in the Sermon on the Mount in Matthew 5."
+  },
+  {
+   "id": "book-011",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "easy",
+   "ref": "Luke 2:11",
+   "quote": "“Today in the city of David a Savior has been born to you. He is Christ the Lord!”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Luke",
+    "Matthew",
+    "Mark",
+    "John"
+   ],
+   "answer": "Luke",
+   "explain": "An angel announced Jesus' birth to the shepherds in Luke 2."
+  },
+  {
+   "id": "book-012",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "easy",
+   "ref": "John 3:16",
+   "quote": "“For God so loved the world that He gave His one and only Son”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "John",
+    "Romans",
+    "1 John",
+    "Matthew"
+   ],
+   "answer": "John",
+   "explain": "Jesus spoke these words to Nicodemus in John 3."
+  },
+  {
+   "id": "book-013",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "easy",
+   "ref": "Acts 2:4",
+   "question": "The believers are filled with the Holy Spirit and begin to speak in other tongues.",
+   "choices": [
+    "Acts",
+    "Romans",
+    "Luke",
+    "1 Corinthians"
+   ],
+   "answer": "Acts",
+   "explain": "The Holy Spirit came at Pentecost in Acts 2."
+  },
+  {
+   "id": "book-014",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "easy",
+   "ref": "Revelation 21:4",
+   "quote": "“there will be no more death or mourning or crying or pain”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Revelation",
+    "Isaiah",
+    "Daniel",
+    "Jude"
+   ],
+   "answer": "Revelation",
+   "explain": "John saw the new heaven and new earth in Revelation 21."
+  },
+  {
+   "id": "book-015",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "medium",
+   "ref": "Genesis 37:3",
+   "question": "Israel makes his favorite son a robe of many colors.",
+   "choices": [
+    "Genesis",
+    "Exodus",
+    "1 Samuel",
+    "Ruth"
+   ],
+   "answer": "Genesis",
+   "explain": "Jacob gave Joseph the robe in Genesis 37."
+  },
+  {
+   "id": "book-016",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "medium",
+   "ref": "Leviticus 19:18",
+   "quote": "“love your neighbor as yourself. I am the LORD.”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Leviticus",
+    "Deuteronomy",
+    "Exodus",
+    "Numbers"
+   ],
+   "answer": "Leviticus",
+   "explain": "This command appears in the holiness laws of Leviticus 19."
+  },
+  {
+   "id": "book-017",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "medium",
+   "ref": "Numbers 6:24",
+   "quote": "“May the LORD bless you and keep you;”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Numbers",
+    "Psalms",
+    "Deuteronomy",
+    "Leviticus"
+   ],
+   "answer": "Numbers",
+   "explain": "This is the start of the priestly blessing the LORD gave Aaron in Numbers 6."
+  },
+  {
+   "id": "book-018",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "medium",
+   "ref": "Ruth 1:16",
+   "quote": "“For wherever you go, I will go, and wherever you live, I will live;”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Ruth",
+    "Esther",
+    "Judges",
+    "1 Samuel"
+   ],
+   "answer": "Ruth",
+   "explain": "Ruth said this to Naomi in Ruth 1."
+  },
+  {
+   "id": "book-019",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "medium",
+   "ref": "2 Kings 2:11",
+   "question": "A chariot of fire with horses of fire appears, and a prophet goes up into heaven in a whirlwind.",
+   "choices": [
+    "2 Kings",
+    "1 Kings",
+    "Ezekiel",
+    "2 Chronicles"
+   ],
+   "answer": "2 Kings",
+   "explain": "Elijah was taken up in the whirlwind in 2 Kings 2."
+  },
+  {
+   "id": "book-020",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "medium",
+   "ref": "Nehemiah 8:10",
+   "quote": "“Do not grieve, for the joy of the LORD is your strength.”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Nehemiah",
+    "Ezra",
+    "Haggai",
+    "Psalms"
+   ],
+   "answer": "Nehemiah",
+   "explain": "Nehemiah and Ezra spoke these words to the people as they heard the Law."
+  },
+  {
+   "id": "book-021",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "medium",
+   "ref": "Esther 4:14",
+   "quote": "“And who knows if perhaps you have come to the kingdom for such a time as this?”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Esther",
+    "Ruth",
+    "Daniel",
+    "Ezra"
+   ],
+   "answer": "Esther",
+   "explain": "Mordecai sent this message to Queen Esther."
+  },
+  {
+   "id": "book-022",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "medium",
+   "ref": "Proverbs 3:5",
+   "quote": "“Trust in the LORD with all your heart, and lean not on your own understanding;”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Proverbs",
+    "Psalms",
+    "Ecclesiastes",
+    "Job"
+   ],
+   "answer": "Proverbs",
+   "explain": "This well-known call to trust the LORD is in Proverbs 3."
+  },
+  {
+   "id": "book-023",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "medium",
+   "ref": "Ecclesiastes 3:1",
+   "quote": "“To everything there is a season, and a time for every purpose under heaven:”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Ecclesiastes",
+    "Proverbs",
+    "Job",
+    "Song of Solomon"
+   ],
+   "answer": "Ecclesiastes",
+   "explain": "The poem about a time for everything opens Ecclesiastes 3."
+  },
+  {
+   "id": "book-024",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "medium",
+   "ref": "Isaiah 40:31",
+   "quote": "“they will mount up with wings like eagles; they will run and not grow weary”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Isaiah",
+    "Psalms",
+    "Jeremiah",
+    "Malachi"
+   ],
+   "answer": "Isaiah",
+   "explain": "Isaiah 40 promises renewed strength to those who wait upon the LORD."
+  },
+  {
+   "id": "book-025",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "medium",
+   "ref": "Jeremiah 29:11",
+   "quote": "“For I know the plans I have for you, declares the LORD, plans to prosper you and not to harm you”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Jeremiah",
+    "Isaiah",
+    "Lamentations",
+    "Ezekiel"
+   ],
+   "answer": "Jeremiah",
+   "explain": "This promise was written to the exiles in Babylon in Jeremiah 29."
+  },
+  {
+   "id": "book-026",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "medium",
+   "ref": "Ezekiel 37:4",
+   "quote": "“Prophesy concerning these bones and tell them, ‘Dry bones, hear the word of the LORD!”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Ezekiel",
+    "Daniel",
+    "Isaiah",
+    "Zechariah"
+   ],
+   "answer": "Ezekiel",
+   "explain": "Ezekiel was set in a valley of dry bones in Ezekiel 37."
+  },
+  {
+   "id": "book-027",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "medium",
+   "ref": "Micah 6:8",
+   "quote": "“what does the LORD require of you but to act justly, to love mercy, and to walk humbly with your God?”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Micah",
+    "Amos",
+    "Hosea",
+    "Habakkuk"
+   ],
+   "answer": "Micah",
+   "explain": "Micah 6 sums up what the LORD requires."
+  },
+  {
+   "id": "book-028",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "medium",
+   "ref": "Acts 1:8",
+   "quote": "“you will be My witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth.”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Acts",
+    "Luke",
+    "Matthew",
+    "Romans"
+   ],
+   "answer": "Acts",
+   "explain": "Jesus told His apostles this before He ascended, in Acts 1."
+  },
+  {
+   "id": "book-029",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "medium",
+   "ref": "1 Corinthians 13:4",
+   "quote": "“Love is patient, love is kind. It does not envy, it does not boast, it is not proud.”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "1 Corinthians",
+    "1 John",
+    "Romans",
+    "Galatians"
+   ],
+   "answer": "1 Corinthians",
+   "explain": "Paul's chapter on love is 1 Corinthians 13."
+  },
+  {
+   "id": "book-030",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "medium",
+   "ref": "Philippians 4:13",
+   "quote": "“I can do all things through Christ who gives me strength.”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Philippians",
+    "Colossians",
+    "Ephesians",
+    "2 Timothy"
+   ],
+   "answer": "Philippians",
+   "explain": "Paul wrote this from prison to the church in Philippi."
+  },
+  {
+   "id": "book-031",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "challenge",
+   "ref": "Exodus 2:3",
+   "question": "A mother places her baby in a papyrus basket among the reeds along the bank of the Nile.",
+   "choices": [
+    "Exodus",
+    "Genesis",
+    "Numbers",
+    "1 Samuel"
+   ],
+   "answer": "Exodus",
+   "explain": "Moses' mother hid him in the basket in Exodus 2."
+  },
+  {
+   "id": "book-032",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "challenge",
+   "ref": "Deuteronomy 31:6",
+   "quote": "“He will never leave you nor forsake you.”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Deuteronomy",
+    "Joshua",
+    "Hebrews",
+    "Isaiah"
+   ],
+   "answer": "Deuteronomy",
+   "explain": "Moses encouraged Israel with these words in Deuteronomy 31."
+  },
+  {
+   "id": "book-033",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "challenge",
+   "ref": "1 Kings 18:38",
+   "question": "The fire of the LORD consumes the sacrifice, the wood, the stones, the dust and the water in the trench.",
+   "choices": [
+    "1 Kings",
+    "2 Kings",
+    "Leviticus",
+    "Judges"
+   ],
+   "answer": "1 Kings",
+   "explain": "God answered Elijah by fire on Mount Carmel in 1 Kings 18."
+  },
+  {
+   "id": "book-034",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "challenge",
+   "ref": "2 Chronicles 7:14",
+   "quote": "“if My people who are called by My name humble themselves and pray and seek My face”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "2 Chronicles",
+    "1 Kings",
+    "Nehemiah",
+    "Ezra"
+   ],
+   "answer": "2 Chronicles",
+   "explain": "The LORD answered Solomon's prayer at the temple dedication in 2 Chronicles 7."
+  },
+  {
+   "id": "book-035",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "challenge",
+   "ref": "Ezra 7:10",
+   "question": "A scribe sets his heart to study the Law of the LORD, to practice it, and to teach it in Israel.",
+   "choices": [
+    "Ezra",
+    "Nehemiah",
+    "2 Chronicles",
+    "Malachi"
+   ],
+   "answer": "Ezra",
+   "explain": "Ezra 7 describes Ezra this way."
+  },
+  {
+   "id": "book-036",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "challenge",
+   "ref": "Job 19:25",
+   "quote": "“But I know that my Redeemer lives, and in the end He will stand upon the earth.”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Job",
+    "Psalms",
+    "Isaiah",
+    "Lamentations"
+   ],
+   "answer": "Job",
+   "explain": "Job spoke this confession of hope in the middle of his suffering."
+  },
+  {
+   "id": "book-037",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "challenge",
+   "ref": "Lamentations 3:22",
+   "quote": "“Because of the loving devotion of the LORD we are not consumed, for His mercies never fail.”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Lamentations",
+    "Jeremiah",
+    "Psalms",
+    "Hosea"
+   ],
+   "answer": "Lamentations",
+   "explain": "This hope is found in the middle of Lamentations 3."
+  },
+  {
+   "id": "book-038",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "challenge",
+   "ref": "Joel 2:28",
+   "quote": "“I will pour out My Spirit on all people. Your sons and daughters will prophesy”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Joel",
+    "Amos",
+    "Isaiah",
+    "Zechariah"
+   ],
+   "answer": "Joel",
+   "explain": "Peter quoted this prophecy from Joel 2 on the day of Pentecost."
+  },
+  {
+   "id": "book-039",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "challenge",
+   "ref": "Amos 5:24",
+   "quote": "“let justice roll on like a river, and righteousness like an ever-flowing stream.”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Amos",
+    "Micah",
+    "Hosea",
+    "Isaiah"
+   ],
+   "answer": "Amos",
+   "explain": "The LORD spoke this through the prophet Amos."
+  },
+  {
+   "id": "book-040",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "challenge",
+   "ref": "Habakkuk 2:4",
+   "quote": "“but the righteous will live by faith”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Habakkuk",
+    "Romans",
+    "Nahum",
+    "Zephaniah"
+   ],
+   "answer": "Habakkuk",
+   "explain": "Paul later quotes this line from Habakkuk 2 in Romans and Galatians."
+  },
+  {
+   "id": "book-041",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "challenge",
+   "ref": "Zechariah 4:6",
+   "quote": "“Not by might nor by power, but by My Spirit, says the LORD of Hosts.”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Zechariah",
+    "Haggai",
+    "Malachi",
+    "Ezra"
+   ],
+   "answer": "Zechariah",
+   "explain": "This word came to Zerubbabel through the prophet Zechariah."
+  },
+  {
+   "id": "book-042",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "challenge",
+   "ref": "Malachi 3:10",
+   "quote": "“See if I will not open the windows of heaven and pour out for you blessing without measure.”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Malachi",
+    "Haggai",
+    "Zechariah",
+    "Joel"
+   ],
+   "answer": "Malachi",
+   "explain": "The LORD calls His people to bring the full tithe in Malachi 3."
+  },
+  {
+   "id": "book-043",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "challenge",
+   "ref": "Galatians 5:22",
+   "quote": "“But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness,”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Galatians",
+    "Ephesians",
+    "Colossians",
+    "Romans"
+   ],
+   "answer": "Galatians",
+   "explain": "Paul lists the fruit of the Spirit in Galatians 5."
+  },
+  {
+   "id": "book-044",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "challenge",
+   "ref": "James 1:5",
+   "quote": "“if any of you lacks wisdom, he should ask God, who gives generously to all without finding fault”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "James",
+    "Proverbs",
+    "1 Peter",
+    "Hebrews"
+   ],
+   "answer": "James",
+   "explain": "James 1 encourages believers to ask God for wisdom."
+  },
+  {
+   "id": "book-045",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "challenge",
+   "ref": "1 Peter 5:7",
+   "quote": "“Cast all your anxiety on Him, because He cares for you.”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "1 Peter",
+    "Philippians",
+    "Psalms",
+    "Matthew"
+   ],
+   "answer": "1 Peter",
+   "explain": "Peter wrote this to believers who were facing suffering."
+  },
+  {
+   "id": "book-046",
+   "type": "book",
+   "topic": "book",
+   "difficulty": "challenge",
+   "ref": "Hebrews 11:1",
+   "quote": "“Now faith is the assurance of what we hope for and the certainty of what we do not see.”",
+   "question": "Which book of the Bible is this verse from?",
+   "choices": [
+    "Hebrews",
+    "Romans",
+    "James",
+    "1 John"
+   ],
+   "answer": "Hebrews",
+   "explain": "Hebrews 11 opens with this definition of faith before listing examples of faith."
+  },
+  {
+   "id": "mix-001",
+   "type": "mixed",
+   "topic": "ot",
+   "difficulty": "easy",
+   "ref": "Genesis 2:7",
+   "question": "From what did the LORD God form man?",
+   "choices": [
+    "The dust of the ground",
+    "Clay from the river",
+    "A stone",
+    "Water"
+   ],
+   "answer": "The dust of the ground",
+   "explain": "Genesis 2:7 says the LORD God formed man from the dust of the ground and breathed the breath of life into his nostrils."
+  },
+  {
+   "id": "mix-002",
+   "type": "mixed",
+   "topic": "ot",
+   "difficulty": "easy",
+   "ref": "Genesis 7:12",
+   "question": "How many days and nights did the rain fall during the flood?",
+   "choices": [
+    "Forty days and forty nights",
+    "Seven days and seven nights",
+    "Twelve days and twelve nights",
+    "One hundred days"
+   ],
+   "answer": "Forty days and forty nights",
+   "explain": "Genesis 7:12 says the rain fell on the earth for forty days and forty nights."
+  },
+  {
+   "id": "mix-003",
+   "type": "mixed",
+   "topic": "ot",
+   "difficulty": "easy",
+   "ref": "Genesis 41:1",
+   "question": "Who had the dream about seven fat cows and seven thin cows?",
+   "choices": [
+    "Pharaoh",
+    "Nebuchadnezzar",
+    "Joseph",
+    "Jacob"
+   ],
+   "answer": "Pharaoh",
+   "explain": "In Genesis 41 Pharaoh dreamed of seven sleek cows and seven ugly, thin cows, and Joseph interpreted the dream."
+  },
+  {
+   "id": "mix-004",
+   "type": "mixed",
+   "topic": "ot",
+   "difficulty": "easy",
+   "ref": "Exodus 20:1",
+   "question": "How many commandments did God speak at Mount Sinai that begin with having no other gods?",
+   "choices": [
+    "Ten",
+    "Seven",
+    "Twelve",
+    "Five"
+   ],
+   "answer": "Ten",
+   "explain": "The Ten Commandments were given at Mount Sinai, beginning in Exodus 20."
+  },
+  {
+   "id": "mix-005",
+   "type": "mixed",
+   "topic": "ot",
+   "difficulty": "easy",
+   "ref": "1 Samuel 16:13",
+   "question": "Whom did Samuel anoint as king in Bethlehem?",
+   "choices": [
+    "David",
+    "Saul",
+    "Solomon",
+    "Jonathan"
+   ],
+   "answer": "David",
+   "explain": "Samuel anointed David, the youngest son of Jesse, in 1 Samuel 16."
+  },
+  {
+   "id": "mix-006",
+   "type": "mixed",
+   "topic": "ot",
+   "difficulty": "easy",
+   "ref": "Daniel 6:16",
+   "question": "Which king ordered Daniel to be thrown into the lions' den?",
+   "choices": [
+    "Darius",
+    "Nebuchadnezzar",
+    "Cyrus",
+    "Belshazzar"
+   ],
+   "answer": "Darius",
+   "explain": "King Darius gave the order, though he had tried to rescue Daniel."
+  },
+  {
+   "id": "mix-007",
+   "type": "mixed",
+   "topic": "gospels",
+   "difficulty": "easy",
+   "ref": "Matthew 2:1",
+   "question": "In which town was Jesus born?",
+   "choices": [
+    "Bethlehem",
+    "Nazareth",
+    "Jerusalem",
+    "Capernaum"
+   ],
+   "answer": "Bethlehem",
+   "explain": "Matthew 2:1 says Jesus was born in Bethlehem in Judea during the time of King Herod."
+  },
+  {
+   "id": "mix-008",
+   "type": "mixed",
+   "topic": "gospels",
+   "difficulty": "easy",
+   "ref": "Luke 2:8",
+   "question": "Who were the first to hear the angels announce Jesus' birth?",
+   "choices": [
+    "Shepherds",
+    "Wise men",
+    "Priests",
+    "Fishermen"
+   ],
+   "answer": "Shepherds",
+   "explain": "Luke 2:8-10 says an angel appeared to shepherds keeping watch over their flocks at night."
+  },
+  {
+   "id": "mix-009",
+   "type": "mixed",
+   "topic": "gospels",
+   "difficulty": "easy",
+   "ref": "Matthew 3:13",
+   "question": "Who baptized Jesus in the Jordan River?",
+   "choices": [
+    "John the Baptist",
+    "Peter",
+    "Andrew",
+    "Nicodemus"
+   ],
+   "answer": "John the Baptist",
+   "explain": "Jesus came from Galilee to the Jordan to be baptized by John."
+  },
+  {
+   "id": "mix-010",
+   "type": "mixed",
+   "topic": "gospels",
+   "difficulty": "easy",
+   "ref": "Matthew 10:2",
+   "question": "How many apostles did Jesus choose?",
+   "choices": [
+    "Twelve",
+    "Ten",
+    "Seven",
+    "Seventy"
+   ],
+   "answer": "Twelve",
+   "explain": "Matthew 10:2 lists the names of the twelve apostles."
+  },
+  {
+   "id": "mix-011",
+   "type": "mixed",
+   "topic": "gospels",
+   "difficulty": "easy",
+   "ref": "John 11:43",
+   "question": "Whom did Jesus raise from the dead after he had been in the tomb four days?",
+   "choices": [
+    "Lazarus",
+    "Jairus",
+    "The widow's son",
+    "Tabitha"
+   ],
+   "answer": "Lazarus",
+   "explain": "Jesus called Lazarus out of the tomb in John 11."
+  },
+  {
+   "id": "mix-012",
+   "type": "mixed",
+   "topic": "gospels",
+   "difficulty": "easy",
+   "ref": "John 11:35",
+   "question": "What is the shortest verse in the Bible, found in John 11?",
+   "choices": [
+    "Jesus wept.",
+    "Rejoice always.",
+    "Pray without ceasing.",
+    "God is love."
+   ],
+   "answer": "Jesus wept.",
+   "explain": "John 11:35, \"Jesus wept.\", is the shortest verse in most English Bibles."
+  },
+  {
+   "id": "mix-013",
+   "type": "mixed",
+   "topic": "acts",
+   "difficulty": "easy",
+   "ref": "Acts 2:1",
+   "question": "On which feast day did the Holy Spirit come upon the believers?",
+   "choices": [
+    "Pentecost",
+    "Passover",
+    "Tabernacles",
+    "Purim"
+   ],
+   "answer": "Pentecost",
+   "explain": "Acts 2:1 says the believers were all together when the day of Pentecost came."
+  },
+  {
+   "id": "mix-014",
+   "type": "mixed",
+   "topic": "acts",
+   "difficulty": "easy",
+   "ref": "Acts 9:3",
+   "question": "On the road to which city did Saul see a light from heaven?",
+   "choices": [
+    "Damascus",
+    "Jerusalem",
+    "Antioch",
+    "Tarsus"
+   ],
+   "answer": "Damascus",
+   "explain": "As Saul approached Damascus, a light from heaven flashed around him."
+  },
+  {
+   "id": "mix-015",
+   "type": "mixed",
+   "topic": "people",
+   "difficulty": "easy",
+   "ref": "Genesis 5:24",
+   "question": "Which man walked with God, and then he was no more, because God had taken him away?",
+   "choices": [
+    "Enoch",
+    "Noah",
+    "Elijah",
+    "Methuselah"
+   ],
+   "answer": "Enoch",
+   "explain": "Genesis 5:24 says Enoch walked with God, and then he was no more, because God had taken him away."
+  },
+  {
+   "id": "mix-016",
+   "type": "mixed",
+   "topic": "people",
+   "difficulty": "easy",
+   "ref": "Genesis 6:9",
+   "question": "Who found favor in the eyes of the LORD before the flood?",
+   "choices": [
+    "Noah",
+    "Abraham",
+    "Lot",
+    "Enoch"
+   ],
+   "answer": "Noah",
+   "explain": "Genesis 6:8-9 says Noah found favor in the eyes of the LORD and was a righteous man."
+  },
+  {
+   "id": "mix-017",
+   "type": "mixed",
+   "topic": "ot",
+   "difficulty": "medium",
+   "ref": "Genesis 32:28",
+   "question": "What new name did God give Jacob after they wrestled?",
+   "choices": [
+    "Israel",
+    "Abraham",
+    "Judah",
+    "Ephraim"
+   ],
+   "answer": "Israel",
+   "explain": "In Genesis 32:28 Jacob was told he would no longer be called Jacob, but Israel."
+  },
+  {
+   "id": "mix-018",
+   "type": "mixed",
+   "topic": "ot",
+   "difficulty": "medium",
+   "ref": "Exodus 31:18",
+   "question": "On what were the two tablets of the Testimony written?",
+   "choices": [
+    "Stone",
+    "Clay",
+    "Wood",
+    "Gold"
+   ],
+   "answer": "Stone",
+   "explain": "Exodus 31:18 says God gave Moses two tablets of stone, inscribed by the finger of God."
+  },
+  {
+   "id": "mix-019",
+   "type": "mixed",
+   "topic": "ot",
+   "difficulty": "medium",
+   "ref": "Numbers 13:2",
+   "question": "How many spies did Moses send to explore the land of Canaan, one from each tribe?",
+   "choices": [
+    "Twelve",
+    "Ten",
+    "Two",
+    "Forty"
+   ],
+   "answer": "Twelve",
+   "explain": "Numbers 13 describes twelve spies, one leader from each tribe."
+  },
+  {
+   "id": "mix-020",
+   "type": "mixed",
+   "topic": "ot",
+   "difficulty": "medium",
+   "ref": "Joshua 2:1",
+   "question": "Which woman in Jericho hid the two spies?",
+   "choices": [
+    "Rahab",
+    "Deborah",
+    "Jael",
+    "Ruth"
+   ],
+   "answer": "Rahab",
+   "explain": "Rahab hid the spies on her roof under stalks of flax."
+  },
+  {
+   "id": "mix-021",
+   "type": "mixed",
+   "topic": "ot",
+   "difficulty": "medium",
+   "ref": "Judges 4:4",
+   "question": "Which prophetess was leading Israel at the time of Barak?",
+   "choices": [
+    "Deborah",
+    "Miriam",
+    "Huldah",
+    "Anna"
+   ],
+   "answer": "Deborah",
+   "explain": "Judges 4:4 says Deborah, a prophetess, was judging Israel at that time."
+  },
+  {
+   "id": "mix-022",
+   "type": "mixed",
+   "topic": "ot",
+   "difficulty": "medium",
+   "ref": "1 Kings 6:1",
+   "question": "Which king built the temple of the LORD in Jerusalem?",
+   "choices": [
+    "Solomon",
+    "David",
+    "Hezekiah",
+    "Josiah"
+   ],
+   "answer": "Solomon",
+   "explain": "1 Kings 6 records Solomon building the temple."
+  },
+  {
+   "id": "mix-023",
+   "type": "mixed",
+   "topic": "ot",
+   "difficulty": "medium",
+   "ref": "2 Kings 5:14",
+   "question": "How many times did Naaman dip himself in the Jordan to be healed?",
+   "choices": [
+    "Seven",
+    "Three",
+    "Twelve",
+    "One"
+   ],
+   "answer": "Seven",
+   "explain": "Naaman dipped himself seven times in the Jordan, as the man of God had instructed."
+  },
+  {
+   "id": "mix-024",
+   "type": "mixed",
+   "topic": "gospels",
+   "difficulty": "medium",
+   "ref": "Matthew 14:21",
+   "question": "About how many men were fed with five loaves and two fish, besides women and children?",
+   "choices": [
+    "Five thousand",
+    "Four thousand",
+    "Five hundred",
+    "Three thousand"
+   ],
+   "answer": "Five thousand",
+   "explain": "Matthew 14:21 says about five thousand men were fed, besides women and children."
+  },
+  {
+   "id": "mix-025",
+   "type": "mixed",
+   "topic": "gospels",
+   "difficulty": "medium",
+   "ref": "Matthew 17:3",
+   "question": "Which two Old Testament figures appeared with Jesus at the Transfiguration?",
+   "choices": [
+    "Moses and Elijah",
+    "Abraham and Moses",
+    "Elijah and Elisha",
+    "David and Elijah"
+   ],
+   "answer": "Moses and Elijah",
+   "explain": "Matthew 17:3 says Moses and Elijah appeared before them, talking with Jesus."
+  },
+  {
+   "id": "mix-026",
+   "type": "mixed",
+   "topic": "gospels",
+   "difficulty": "medium",
+   "ref": "Luke 10:33",
+   "question": "In Jesus' parable, who stopped to help the man beaten by robbers?",
+   "choices": [
+    "A Samaritan",
+    "A priest",
+    "A Levite",
+    "A Pharisee"
+   ],
+   "answer": "A Samaritan",
+   "explain": "In Luke 10 a priest and a Levite passed by, but a Samaritan had compassion on the man."
+  },
+  {
+   "id": "mix-027",
+   "type": "mixed",
+   "topic": "gospels",
+   "difficulty": "medium",
+   "ref": "Luke 15:11",
+   "question": "In the parable of the prodigal son, how many sons did the father have?",
+   "choices": [
+    "Two",
+    "Three",
+    "One",
+    "Four"
+   ],
+   "answer": "Two",
+   "explain": "Luke 15:11 says a man had two sons, and the younger asked for his share of the estate."
+  },
+  {
+   "id": "mix-028",
+   "type": "mixed",
+   "topic": "gospels",
+   "difficulty": "medium",
+   "ref": "John 2:11",
+   "question": "Where did Jesus perform His first sign, turning water into wine?",
+   "choices": [
+    "Cana in Galilee",
+    "Capernaum",
+    "Bethany",
+    "Jerusalem"
+   ],
+   "answer": "Cana in Galilee",
+   "explain": "John 2:11 says Jesus performed this first sign in Cana of Galilee."
+  },
+  {
+   "id": "mix-029",
+   "type": "mixed",
+   "topic": "gospels",
+   "difficulty": "medium",
+   "ref": "Mark 5:41",
+   "question": "What did Jesus say to Jairus' daughter before she got up?",
+   "choices": [
+    "Talitha koum!",
+    "Ephphatha!",
+    "Eli, Eli, lema sabachthani?",
+    "Rabboni!"
+   ],
+   "answer": "Talitha koum!",
+   "explain": "Mark 5:41 records Jesus saying, \"Talitha koum!\" which means, \"Little girl, I say to you, get up!\""
+  },
+  {
+   "id": "mix-030",
+   "type": "mixed",
+   "topic": "acts",
+   "difficulty": "medium",
+   "ref": "Acts 7:59",
+   "question": "Who was the first Christian martyr, stoned while praying for his killers?",
+   "choices": [
+    "Stephen",
+    "James",
+    "Peter",
+    "Paul"
+   ],
+   "answer": "Stephen",
+   "explain": "Stephen was stoned in Acts 7 and prayed, \"Lord, do not hold this sin against them.\""
+  },
+  {
+   "id": "mix-031",
+   "type": "mixed",
+   "topic": "acts",
+   "difficulty": "medium",
+   "ref": "Acts 10:1",
+   "question": "Which Roman centurion in Caesarea sent for Peter?",
+   "choices": [
+    "Cornelius",
+    "Julius",
+    "The centurion at the cross",
+    "Claudius Lysias"
+   ],
+   "answer": "Cornelius",
+   "explain": "Cornelius, a centurion of the Italian Regiment, sent for Peter in Acts 10."
+  },
+  {
+   "id": "mix-032",
+   "type": "mixed",
+   "topic": "acts",
+   "difficulty": "medium",
+   "ref": "Acts 11:26",
+   "question": "In which city were the disciples first called Christians?",
+   "choices": [
+    "Antioch",
+    "Jerusalem",
+    "Rome",
+    "Ephesus"
+   ],
+   "answer": "Antioch",
+   "explain": "Acts 11:26 says the disciples were first called Christians in Antioch."
+  },
+  {
+   "id": "mix-033",
+   "type": "mixed",
+   "topic": "acts",
+   "difficulty": "medium",
+   "ref": "Acts 16:14",
+   "question": "Which seller of purple cloth in Philippi believed the Lord opened her heart to Paul's message?",
+   "choices": [
+    "Lydia",
+    "Priscilla",
+    "Dorcas",
+    "Phoebe"
+   ],
+   "answer": "Lydia",
+   "explain": "Lydia, a dealer in purple cloth from Thyatira, listened and the Lord opened her heart."
+  },
+  {
+   "id": "mix-034",
+   "type": "mixed",
+   "topic": "people",
+   "difficulty": "medium",
+   "ref": "Genesis 21:3",
+   "question": "What name did Abraham give the son Sarah bore him?",
+   "choices": [
+    "Isaac",
+    "Ishmael",
+    "Jacob",
+    "Esau"
+   ],
+   "answer": "Isaac",
+   "explain": "Genesis 21:3 says Abraham gave the name Isaac to the son Sarah bore him."
+  },
+  {
+   "id": "mix-035",
+   "type": "mixed",
+   "topic": "people",
+   "difficulty": "medium",
+   "ref": "Exodus 15:20",
+   "question": "Which prophetess, the sister of Aaron, led the women with tambourines after crossing the sea?",
+   "choices": [
+    "Miriam",
+    "Deborah",
+    "Huldah",
+    "Zipporah"
+   ],
+   "answer": "Miriam",
+   "explain": "Exodus 15:20 calls Miriam the prophetess, Aaron's sister."
+  },
+  {
+   "id": "mix-036",
+   "type": "mixed",
+   "topic": "people",
+   "difficulty": "medium",
+   "ref": "1 Samuel 18:1",
+   "question": "Who was David's close friend and the son of King Saul?",
+   "choices": [
+    "Jonathan",
+    "Abner",
+    "Joab",
+    "Samuel"
+   ],
+   "answer": "Jonathan",
+   "explain": "1 Samuel 18:1 says Jonathan's soul was knit with David's."
+  },
+  {
+   "id": "mix-037",
+   "type": "mixed",
+   "topic": "ot",
+   "difficulty": "challenge",
+   "ref": "Genesis 5:27",
+   "question": "How old was Methuselah when he died?",
+   "choices": [
+    "969 years",
+    "930 years",
+    "777 years",
+    "950 years"
+   ],
+   "answer": "969 years",
+   "explain": "Genesis 5:27 says Methuselah lived a total of 969 years."
+  },
+  {
+   "id": "mix-038",
+   "type": "mixed",
+   "topic": "ot",
+   "difficulty": "challenge",
+   "ref": "Exodus 2:10",
+   "question": "Who gave Moses his name?",
+   "choices": [
+    "Pharaoh’s daughter",
+    "His mother Jochebed",
+    "Miriam",
+    "Aaron"
+   ],
+   "answer": "Pharaoh’s daughter",
+   "explain": "Pharaoh's daughter named him Moses, saying, \"I drew him out of the water.\""
+  },
+  {
+   "id": "mix-039",
+   "type": "mixed",
+   "topic": "ot",
+   "difficulty": "challenge",
+   "ref": "Judges 7:7",
+   "question": "With how many men did the LORD tell Gideon He would save Israel?",
+   "choices": [
+    "Three hundred",
+    "Thirty",
+    "One thousand",
+    "Ten thousand"
+   ],
+   "answer": "Three hundred",
+   "explain": "Judges 7:7 says the LORD would save Israel with the three hundred men who lapped the water."
+  },
+  {
+   "id": "mix-040",
+   "type": "mixed",
+   "topic": "ot",
+   "difficulty": "challenge",
+   "ref": "1 Samuel 17:4",
+   "question": "How tall was Goliath according to 1 Samuel 17?",
+   "choices": [
+    "Six cubits and a span",
+    "Four cubits and a span",
+    "Nine feet",
+    "Ten cubits"
+   ],
+   "answer": "Six cubits and a span",
+   "explain": "1 Samuel 17:4 says Goliath was six cubits and a span in height."
+  },
+  {
+   "id": "mix-041",
+   "type": "mixed",
+   "topic": "ot",
+   "difficulty": "challenge",
+   "ref": "2 Kings 22:1",
+   "question": "Which king of Judah began to reign at eight years old and later repaired the temple, where the Book of the Law was found?",
+   "choices": [
+    "Josiah",
+    "Joash",
+    "Hezekiah",
+    "Manasseh"
+   ],
+   "answer": "Josiah",
+   "explain": "Josiah was eight years old when he became king, and the Book of the Law was found during the temple repairs."
+  },
+  {
+   "id": "mix-042",
+   "type": "mixed",
+   "topic": "ot",
+   "difficulty": "challenge",
+   "ref": "Ezra 1:1",
+   "question": "Which king of Persia issued a proclamation allowing the exiles to return and rebuild the temple?",
+   "choices": [
+    "Cyrus",
+    "Darius",
+    "Artaxerxes",
+    "Xerxes"
+   ],
+   "answer": "Cyrus",
+   "explain": "Ezra 1:1 says the LORD stirred the spirit of Cyrus king of Persia to make the proclamation."
+  },
+  {
+   "id": "mix-043",
+   "type": "mixed",
+   "topic": "ot",
+   "difficulty": "challenge",
+   "ref": "Nehemiah 6:15",
+   "question": "In how many days was the wall of Jerusalem finished?",
+   "choices": [
+    "Fifty-two",
+    "Forty",
+    "Seventy",
+    "Twelve"
+   ],
+   "answer": "Fifty-two",
+   "explain": "Nehemiah 6:15 says the wall was completed in fifty-two days, on the twenty-fifth of Elul."
+  },
+  {
+   "id": "mix-044",
+   "type": "mixed",
+   "topic": "gospels",
+   "difficulty": "challenge",
+   "ref": "Matthew 1:17",
+   "question": "How many generations does Matthew list from Abraham to David, from David to the exile, and from the exile to Christ?",
+   "choices": [
+    "Fourteen in each",
+    "Twelve in each",
+    "Ten in each",
+    "Seven in each"
+   ],
+   "answer": "Fourteen in each",
+   "explain": "Matthew 1:17 counts fourteen generations in each of the three sections."
+  },
+  {
+   "id": "mix-045",
+   "type": "mixed",
+   "topic": "gospels",
+   "difficulty": "challenge",
+   "ref": "Luke 3:23",
+   "question": "About how old was Jesus when He began His ministry?",
+   "choices": [
+    "Thirty",
+    "Twenty",
+    "Forty",
+    "Twenty-five"
+   ],
+   "answer": "Thirty",
+   "explain": "Luke 3:23 says Jesus Himself was about thirty years old when He began His ministry."
+  },
+  {
+   "id": "mix-046",
+   "type": "mixed",
+   "topic": "gospels",
+   "difficulty": "challenge",
+   "ref": "John 21:11",
+   "question": "How many large fish were in the net when the disciples hauled it in after the resurrection?",
+   "choices": [
+    "153",
+    "120",
+    "70",
+    "12"
+   ],
+   "answer": "153",
+   "explain": "John 21:11 says the net was full of large fish, 153 of them, and yet it was not torn."
+  },
+  {
+   "id": "mix-047",
+   "type": "mixed",
+   "topic": "gospels",
+   "difficulty": "challenge",
+   "ref": "Mark 15:21",
+   "question": "Who was forced to carry Jesus' cross?",
+   "choices": [
+    "Simon of Cyrene",
+    "Joseph of Arimathea",
+    "Simon Peter",
+    "Barabbas"
+   ],
+   "answer": "Simon of Cyrene",
+   "explain": "Mark 15:21 says Simon of Cyrene, the father of Alexander and Rufus, was forced to carry the cross."
+  },
+  {
+   "id": "mix-048",
+   "type": "mixed",
+   "topic": "gospels",
+   "difficulty": "challenge",
+   "ref": "Luke 24:13",
+   "question": "To which village were the two disciples walking when the risen Jesus joined them?",
+   "choices": [
+    "Emmaus",
+    "Bethany",
+    "Bethphage",
+    "Jericho"
+   ],
+   "answer": "Emmaus",
+   "explain": "Luke 24:13 says two of them were going to a village called Emmaus, about seven miles from Jerusalem."
+  },
+  {
+   "id": "mix-049",
+   "type": "mixed",
+   "topic": "acts",
+   "difficulty": "challenge",
+   "ref": "Acts 1:15",
+   "question": "About how many believers were gathered when Peter proposed choosing a replacement for Judas?",
+   "choices": [
+    "A hundred and twenty",
+    "Seventy",
+    "Five hundred",
+    "Three thousand"
+   ],
+   "answer": "A hundred and twenty",
+   "explain": "Acts 1:15 says a gathering of about a hundred and twenty believers was there."
+  },
+  {
+   "id": "mix-050",
+   "type": "mixed",
+   "topic": "acts",
+   "difficulty": "challenge",
+   "ref": "Acts 12:12",
+   "question": "To whose house did Peter go after the angel freed him from prison?",
+   "choices": [
+    "Mary the mother of John Mark",
+    "Lydia",
+    "Martha",
+    "Priscilla"
+   ],
+   "answer": "Mary the mother of John Mark",
+   "explain": "Peter went to the house of Mary the mother of John, also called Mark, where many had gathered to pray."
+  },
+  {
+   "id": "mix-051",
+   "type": "mixed",
+   "topic": "acts",
+   "difficulty": "challenge",
+   "ref": "Acts 20:9",
+   "question": "Which young man fell from a third-story window while Paul preached late into the night?",
+   "choices": [
+    "Eutychus",
+    "Timothy",
+    "Trophimus",
+    "Sopater"
+   ],
+   "answer": "Eutychus",
+   "explain": "Eutychus sank into a deep sleep and fell, and Paul went down and embraced him."
+  },
+  {
+   "id": "mix-052",
+   "type": "mixed",
+   "topic": "acts",
+   "difficulty": "challenge",
+   "ref": "Acts 27:37",
+   "question": "How many people were on board the ship with Paul during the storm?",
+   "choices": [
+    "276",
+    "120",
+    "300",
+    "153"
+   ],
+   "answer": "276",
+   "explain": "Acts 27:37 says there were 276 of them on board."
+  },
+  {
+   "id": "mix-053",
+   "type": "mixed",
+   "topic": "acts",
+   "difficulty": "challenge",
+   "ref": "Acts 28:1",
+   "question": "On which island did Paul and the others land after the shipwreck?",
+   "choices": [
+    "Malta",
+    "Crete",
+    "Cyprus",
+    "Sicily"
+   ],
+   "answer": "Malta",
+   "explain": "Acts 28:1 says they learned that the island was called Malta."
+  },
+  {
+   "id": "mix-054",
+   "type": "mixed",
+   "topic": "people",
+   "difficulty": "challenge",
+   "ref": "Genesis 25:26",
+   "question": "Which twin was born holding his brother's heel?",
+   "choices": [
+    "Jacob",
+    "Esau",
+    "Perez",
+    "Zerah"
+   ],
+   "answer": "Jacob",
+   "explain": "Genesis 25:26 says the second twin came out with his hand grasping Esau's heel, so he was named Jacob."
+  },
+  {
+   "id": "mix-055",
+   "type": "mixed",
+   "topic": "people",
+   "difficulty": "challenge",
+   "ref": "Luke 2:36",
+   "question": "Which prophetess, the daughter of Phanuel, spoke about Jesus in the temple?",
+   "choices": [
+    "Anna",
+    "Elizabeth",
+    "Deborah",
+    "Huldah"
+   ],
+   "answer": "Anna",
+   "explain": "Luke 2:36 introduces Anna, a prophetess, who gave thanks to God and spoke about the child."
+  },
+  {
+   "id": "mix-056",
+   "type": "mixed",
+   "topic": "people",
+   "difficulty": "challenge",
+   "ref": "Acts 18:2",
+   "question": "Which couple did Paul meet in Corinth, fellow tentmakers with whom he stayed?",
+   "choices": [
+    "Aquila and Priscilla",
+    "Ananias and Sapphira",
+    "Andronicus and Junia",
+    "Philemon and Apphia"
+   ],
+   "answer": "Aquila and Priscilla",
+   "explain": "Paul met Aquila and his wife Priscilla in Corinth, and because they were tentmakers like him, he stayed and worked with them."
+  }
+ ]
+}
